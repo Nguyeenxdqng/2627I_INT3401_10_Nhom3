@@ -28,7 +28,7 @@
 \author{\IEEEauthorblockN{Trường Ngọc Anh}
 \IEEEauthorblockA{\textit{Mã sinh viên:} 24022944}
 \and
-\IEEEauthorblockN{Giáp Vũ Diệu Kỳ}
+\IEEEauthorblockN{Giáp Vũ Diệu Huyền}
 \IEEEauthorblockA{\textit{Mã sinh viên:} 24023008}
 \and
 \IEEEauthorblockN{Nguyễn Mai Phương Thúy}
@@ -80,7 +80,7 @@ Pac-Man là môi trường mẫu trong môn học CS188 của UC Berkeley \cite{
         \textbf{Thành viên} & \textbf{MSSV} & \textbf{Đóng góp} & \textbf{Công việc} \\
     \midrule
         Trương Ngọc Anh & 24022944 & 25\% & P1: q1--q4 (DFS, BFS, UCS, A*), q8 (ClosestDot); testcase so sánh Minimax và Alpha-Beta \\
-        Giáp Vũ Diệu Kỳ & 24023008 & 25\% & P1: q5 (CornersProblem), q6, q7 (heuristic); P2: q5 (cùng TV4) \\
+        Giáp Vũ Diệu Huyền & 24023008 & 25\% & P1: q5 (CornersProblem), q6, q7 (heuristic); P2: q5 (cùng TV4) \\
         Nguyễn Mai Phương Thúy & 24023072 & 25\% & P2: q1 (Reflex), q2 (Minimax), q3 (Alpha-Beta), q4 (Expectimax) \\
         Nguyễn Hồng Đăng & 24022956 & 25\% & P0: môi trường, repo Git, Autograder; script kiểm thử; P2: q5 (cùng TV2); tổng hợp báo cáo \\
     \bottomrule
@@ -373,7 +373,7 @@ Số hành động \texttt{Stop} lần lượt là 40, 7, 38, 138 và 60 trên 1
 Nhóm đã cài đặt DFS, BFS, UCS, A* với hai heuristic, các tác tử Reflex, Minimax, Alpha-Beta, Expectimax và một hàm đánh giá riêng, đạt 26/25 điểm Project 1 và 25/25 điểm Project 2 theo Autograder. Heuristic của nhóm giảm số nút mở rộng của A* 64,80\% và 75,21\% so với heuristic rỗng, và Alpha-Beta giảm số trạng thái ghi nhận 20,59\% đến 61,23\% so với Minimax với cùng hành động tại hai trạng thái được kiểm tra. Hạn chế gồm: heuristic q6 chưa có chứng minh chấp nhận được cho mọi trạng thái; chênh lệch số ván thắng và thời gian giữa Minimax và Alpha-Beta ở Bảng~\ref{tab:p2} chưa được giải thích; hàm đánh giá không phạt \texttt{Stop} nên có lúc Pac-Man đứng chờ ma; cỡ mẫu 10 ván chưa đủ để phân biệt các phiên bản trọng số. Hướng phát triển gồm thay heuristic q6 bằng tổng Manhattan nhỏ nhất trên mọi thứ tự duyệt góc (tối đa 24 hoán vị) để có cận dưới, xử lý hòa với \texttt{Stop}, và tăng cỡ mẫu thực nghiệm.
 
 \section*{Tuyên bố về việc sử dụng AI}
-Các thành viên sử dụng ChatGPT (OpenAI) và Claude (Anthropic) để hỗ trợ trong quá trình thực hiện bài tập lớn, gồm hỗ trợ viết mã Project 1 và Project 2 và soạn thảo báo cáo này (điền văn bản và mã LaTeX cho bảng, biểu đồ \texttt{pgfplots} dựa trên số liệu, công thức và mã nguồn do nhóm cung cấp). Toàn bộ số liệu thực nghiệm lấy từ log Autograder và kết quả chạy của nhóm; AI không tạo ra hay ước lượng số liệu. Mã do AI hỗ trợ đã được thành viên phụ trách đọc, kiểm thử bằng Autograder và chịu trách nhiệm. AI hỗ trợ gỡ lỗi và gợi ý cài đặt trong search.py, searchAgents.py và multiAgents.py; thành viên phụ trách từng câu đã đọc, chỉnh sửa và kiểm thử bằng Autograder. Các thành viên đã rà soát nội dung báo cáo, đối chiếu công thức với mã nguồn và số liệu với log, và chịu trách nhiệm về tính chính xác của toàn bộ nội dung nộp.
+Nhóm sử dụng ChatGPT (OpenAI) và Claude (Anthropic) để hỗ trợ gợi ý cài đặt, gỡ lỗi mã nguồn trong các tệp \texttt{search.py}, \texttt{searchAgents.py}, \texttt{multiAgents.py} và hỗ trợ trình bày mã LaTeX cho văn bản, bảng biểu, đồ thị \texttt{pgfplots} dựa trên số liệu, công thức do nhóm cung cấp. Toàn bộ số liệu thực nghiệm đều được trích xuất trực tiếp từ nhật ký (log) của Autograder và các lần chạy thực tế của nhóm; AI không tạo ra hay ước lượng bất kỳ số liệu nào. Mọi đoạn mã và nội dung do AI gợi ý đều được thành viên phụ trách từng phần trực tiếp đọc hiểu, chỉnh sửa, kiểm thử bằng Autograder và đối chiếu chéo giữa công thức, mã nguồn với kết quả chạy. Nhóm hoàn toàn chịu trách nhiệm về tính chính xác và tính trung thực của toàn bộ nội dung nộp.
 
 \renewcommand{\refname}{Tài liệu tham khảo}
 \begin{thebibliography}{00}
