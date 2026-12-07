@@ -1,4 +1,4 @@
-# Bài tập lớn Nhập môn Trí tuệ Nhân tạo (`INT3401 10`) — Nhóm 3
+# Bài tập lớn môn Trí tuệ Nhân tạo (`INT3401 10`) — Nhóm 3
 
 **Đề tài:** Cài đặt các thuật toán tìm kiếm và tìm kiếm đối kháng cho Pac-Man ([UC Berkeley CS188](https://inst.eecs.berkeley.edu/~cs188/): Project 1 — Search & Project 2 — Multiagent Search).
 
