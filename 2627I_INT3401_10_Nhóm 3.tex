@@ -46,7 +46,7 @@
 \renewcommand{\IEEEkeywordsname}{Từ khoá}
 
 \begin{abstract}
-Báo cáo trình bày việc cài đặt các thuật toán tìm kiếm (DFS, BFS, UCS, A*) và tìm kiếm đối kháng (Minimax, Alpha-Beta, Expectimax) để điều khiển Pac-Man trong bộ bài tập CS188 (Project 1 và Project 2). Autograder cho 26/25 điểm ở Project 1 (câu q7 đạt 5 điểm so với trần 4 điểm trong tệp cấu hình) và 25/25 điểm ở Project 2. So với heuristic rỗng, heuristic của nhóm giảm số nút mở rộng của A* 64,80\% trên \texttt{mediumCorners} và 75,21\% trên \texttt{trickySearch}. Alpha-Beta cho cùng hành động với Minimax tại hai trạng thái được kiểm tra và giảm số trạng thái ghi nhận từ 20,59\% đến 61,23\%. Expectimax độ sâu 2 kết hợp hàm đánh giá của nhóm thắng 10/10 ván trên \texttt{smallClassic} với điểm trung bình 1405,9. Mã nguồn GitHub: \url{https://github.com/Nguyeenxdqng/2627I_INT3401_10_Nhom3}
+Báo cáo trình bày việc cài đặt các thuật toán tìm kiếm (DFS, BFS, UCS, A*) và tìm kiếm đối kháng (Minimax, Alpha-Beta, Expectimax) để điều khiển Pac-Man trong bộ bài tập CS188 (Project 1 và Project 2). Autograder cho 26/25 điểm ở Project 1 (câu q7 đạt 5 điểm so với trần 4 điểm trong tệp cấu hình) và 25/25 điểm ở Project 2. So với heuristic rỗng, heuristic của nhóm giảm số nút mở rộng của A* 64,80\% trên \texttt{mediumCorners} và 75,21\% trên \texttt{trickySearch}. Alpha-Beta cho cùng hành động với Minimax tại hai trạng thái được kiểm tra và giảm số trạng thái ghi nhận từ 20,59\% đến 61,23\%. Expectimax độ sâu 2 kết hợp hàm đánh giá của nhóm thắng 10/10 ván trên \texttt{smallClassic} với điểm trung bình 1379,6. Mã nguồn GitHub: \url{https://github.com/Nguyeenxdqng/2627I_INT3401_10_Nhom3}
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -222,7 +222,6 @@ Bảng~\ref{tab:p1} và Hình~\ref{fig:nodes} cho thấy trên \texttt{mediumMaz
     \bottomrule
     \end{tabular}
 \end{table}
-
 Với \texttt{mediumCorners}, A* tìm được đường tối ưu dài 106 bước. Số nút giảm từ 1966 xuống 692, dưới cả ba ngưỡng chấm điểm của q6 (2000, 1600, 1200). Với \texttt{trickySearch}, số nút giảm từ 16688 xuống 4137, dưới cả bốn ngưỡng của q7 (15000, 12000, 9000, 7000). Phần trăm giảm tính bằng (rỗng $-$ nhóm)/rỗng. Ở q8, cả 13/13 bài kiểm tra đạt, và \texttt{ClosestDotSearchAgent} tìm được đường 350 bước trên \texttt{bigSearch}.
 
 \subsection{Kết quả Project 2}
@@ -236,16 +235,16 @@ Với \texttt{mediumCorners}, A* tìm được đường tối ưu dài 106 bư�
     \toprule
     Tác tử & Thắng & Điểm TB & Min & Max & s/ván \\
     \midrule
-    Reflex & 9/10 & 1006,4 & $-336$ & 1551 & 0,80 \\
-    Minimax, độ sâu 3 & 5/10 & 430,3 & $-397$ & 1287 & 90,97 \\
-    Alpha-Beta, độ sâu 3 & 4/10 & 313,4 & $-319$ & 1133 & 93,52 \\
-    Expectimax, độ sâu 3 & 4/10 & 140,7 & $-1180$ & 1455 & 331,78 \\
-    Expectimax + better, độ sâu 2 & 10/10 & 1405,9 & 1147 & 1741 & 6,92 \\
+    Reflex & 8/10 & 872,2 & $-187$ & 1348 & 0,11 \\
+    Minimax, độ sâu 3 & 6/10 & 573,4 & $-468$ & 1402 & 11,73 \\
+    Alpha-Beta, độ sâu 3 & 3/10 & 436,4 & $-328$ & 1551 & 7,56 \\
+    Expectimax, độ sâu 3 & 7/10 & 812,8 & $-527$ & 1470 & 16,51 \\
+    Expectimax + better, độ sâu 2 & 10/10 & 1379,6 & 954 & 1708 & 1,07 \\
     \bottomrule
     \end{tabular}
 \end{table}
 
-\begin{figure}[!t]
+\begin{figure}[H]
 \centering
 \begin{minipage}{0.49\columnwidth}
 \centering
@@ -257,7 +256,7 @@ Với \texttt{mediumCorners}, A* tìm được đường tối ưu dài 106 bư�
   ylabel={Thắng (\%)}, ylabel style={font=\scriptsize},
   tick label style={font=\tiny},
   nodes near coords, nodes near coords style={font=\tiny}]
-\addplot coordinates {(1,90)(2,50)(3,40)(4,40)(5,100)};
+\addplot coordinates {(1,80)(2,60)(3,30)(4,70)(5,100)};
 \end{axis}
 \end{tikzpicture}
 \end{minipage}\hfill
@@ -271,7 +270,7 @@ Với \texttt{mediumCorners}, A* tìm được đường tối ưu dài 106 bư�
   ylabel={Điểm trung bình}, ylabel style={font=\scriptsize},
   tick label style={font=\tiny},
   nodes near coords, nodes near coords style={font=\tiny, /pgf/number format/fixed, /pgf/number format/precision=0}]
-\addplot coordinates {(1,1006.4)(2,430.3)(3,313.4)(4,140.7)(5,1405.9)};
+\addplot coordinates {(1,872.2)(2,573.4)(3,436.4)(4,812.8)(5,1379.6)};
 \end{axis}
 \end{tikzpicture}
 \end{minipage}
@@ -279,7 +278,7 @@ Với \texttt{mediumCorners}, A* tìm được đường tối ưu dài 106 bư�
 \label{fig:agents}
 \end{figure}
 
-Bảng~\ref{tab:p2} và Hình~\ref{fig:agents} cho thấy Expectimax độ sâu 2 với hàm đánh giá của nhóm đạt 10/10 ván thắng, điểm trung bình 1405,9 và 6,92 giây mỗi ván. Reflex thắng 9/10 ván và nhanh nhất (0,80 giây mỗi ván). Ba tác tử độ sâu 3 dùng hàm điểm mặc định thắng 4 đến 5 trên 10 ván và chậm hơn nhiều (91 đến 332 giây mỗi ván). Chất lượng hàm đánh giá do đó ảnh hưởng nhiều hơn độ sâu tìm kiếm. Tuy nhiên, so sánh Expectimax mặc định độ sâu 3 với bản dùng hàm của nhóm độ sâu 2 thay đổi đồng thời cả hàm đánh giá lẫn độ sâu, nên chưa tách được tác dụng riêng của từng yếu tố. Hai bài kiểm tra Autograder cho kết quả cùng chiều: Reflex trên \texttt{openClassic} thắng 10/10 (điểm trung bình 1225,3, khoảng 1195 đến 1251), Expectimax với \texttt{evalFn=better} trên \texttt{smallClassic} thắng 10/10 (điểm trung bình 1190,6, khoảng 866 đến 1346).
+Bảng~\ref{tab:p2} và Hình~\ref{fig:agents} cho thấy Expectimax độ sâu 2 với hàm đánh giá của nhóm đạt 10/10 ván thắng, điểm trung bình 1379,6 và 1,07 giây mỗi ván. Reflex thắng 8/10 ván và nhanh nhất (0,11 giây mỗi ván), nhưng điểm thấp nhất của Reflex là $-187$. Ba tác tử độ sâu 3 dùng hàm điểm mặc định thắng từ 3 đến 7 trên 10 ván và chậm hơn nhiều (7,56 đến 16,51 giây mỗi ván); trong đó Expectimax (7/10, điểm trung bình 812,8) tốt hơn Minimax (6/10, 573,4) và Alpha-Beta (3/10, 436,4). Chất lượng hàm đánh giá do đó ảnh hưởng nhiều hơn độ sâu tìm kiếm. Tuy nhiên, so sánh Expectimax mặc định độ sâu 3 với bản dùng hàm của nhóm độ sâu 2 thay đổi đồng thời cả hàm đánh giá lẫn độ sâu, nên chưa tách được tác dụng riêng của từng yếu tố. Hai bài kiểm tra Autograder cho kết quả cùng chiều: Reflex trên \texttt{openClassic} thắng 10/10 (điểm trung bình 1225,3, khoảng 1195 đến 1251), Expectimax với \texttt{evalFn=better} trên \texttt{smallClassic} thắng 10/10 (điểm trung bình 1190,6, khoảng 866 đến 1346).
 
 \begin{table}[!ht]
     \centering
@@ -299,7 +298,7 @@ Bảng~\ref{tab:p2} và Hình~\ref{fig:agents} cho thấy Expectimax độ sâu 
     \end{tabular}
 \end{table}
 
-Bảng~\ref{tab:mmab} cho thấy Alpha-Beta chọn cùng hành động với Minimax ở cả hai trạng thái và giảm số trạng thái ghi nhận từ 607 xuống 482 (20,59\%) trên \texttt{minimaxClassic}, từ 423 xuống 164 (61,23\%) trên \texttt{smallClassic}. Đây là bằng chứng trực tiếp về lợi ích của cắt tỉa trên các trạng thái này. Ở Bảng~\ref{tab:p2}, Alpha-Beta lại thắng ít hơn Minimax một ván (4 so với 5) và mất thời gian mỗi ván hơi nhiều hơn (93,52 so với 90,97 giây). Hai chỉ số này chưa được giải thích bằng số liệu hiện có và có thể do biến động giữa các lần chạy, nên nhóm không dùng chúng để so sánh chất lượng quyết định của hai thuật toán.
+Bảng~\ref{tab:mmab} cho thấy Alpha-Beta chọn cùng hành động với Minimax ở cả hai trạng thái và giảm số trạng thái ghi nhận từ 607 xuống 482 (20,59\%) trên \texttt{minimaxClassic}, từ 423 xuống 164 (61,23\%) trên \texttt{smallClassic}. Đây là bằng chứng trực tiếp về lợi ích của cắt tỉa trên các trạng thái này. Ở Bảng~\ref{tab:p2}, Minimax thắng 6/10 ván, còn Alpha-Beta thắng 3/10; thời gian trung bình tương ứng là 11,73 và 7,56 giây/ván. Kết quả toàn ván này khác phép đo tại trạng thái ban đầu ở Bảng~\ref{tab:mmab}: bảng đó cho thấy Alpha-Beta giữ cùng hành động nhưng sinh ít trạng thái hơn. Vì vậy, nhóm dùng Bảng~\ref{tab:mmab} để minh họa lợi ích cắt tỉa, còn tỉ lệ thắng trong 10 ván không được dùng để kết luận Alpha-Beta chọn hành động tốt hơn Minimax.
 
 \begin{table}[!ht]
     \centering
