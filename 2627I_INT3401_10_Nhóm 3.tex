@@ -25,7 +25,7 @@
 
 \title{Cài đặt thuật toán tìm kiếm và tìm kiếm đối kháng\\cho Pac-Man (CS188 Project 1 và Project 2)}
 
-\author{\IEEEauthorblockN{Trường Ngọc Anh}
+\author{\IEEEauthorblockN{Trương Ngọc Anh}
 \IEEEauthorblockA{\textit{Mã sinh viên:} 24022944}
 \and
 \IEEEauthorblockN{Giáp Vũ Diệu Huyền}
@@ -330,17 +330,16 @@ Bảng~\ref{tab:trap} cho thấy Alpha-Beta thua cả 10 ván còn Expectimax th
     \cmidrule(lr){3-4}\cmidrule(lr){5-6}
     Phiên bản & Thay đổi & Thắng & Điểm TB & Thắng & Điểm TB \\
     \midrule
-    Mặc định (Berkeley) & không dùng \texttt{better} & 7/10 & 912,3 & -- & -- \\
-    Gốc (= v1) & không & 10/10 & 1378,8 & 30/30 & 1404,6 \\
-    v2 & wGhost 12 $\to$ 24 & 9/10 & 1269,9 & -- & -- \\
-    v3 & wNearestFood 10 $\to$ 20 & 10/10 & 1523,4 & 27/30 & 1312,5 \\
-    v4 & wFoodCount 4 $\to$ 8 & 9/10 & 1145,7 & -- & -- \\
-    v5 & thêm capsule ($w=10$) & 10/10 & 1391,9 & 26/30 & 1284,4 \\
+    Mặc định (Berkeley) & không dùng \texttt{better} & 7/10 & 912,3 & 15/30 & 599,7 \\
+    Gốc (= v1) & không & 10/10 & 1354,7 & 27/30 & 1279,6 \\
+    v2 & wGhost 12 $\to$ 24 & 9/10 & 1269,9 & 26/30 & 1221,6 \\
+    v3 & wNearestFood 10 $\to$ 20 & 10/10 & 1366,1 & 27/30 & 1312,5 \\
+    v4 & wFoodCount 4 $\to$ 8 & 9/10 & 1145,7 & 26/30 & 1180,6 \\
     \bottomrule
     \end{tabular}
 \end{table}
 
-Trên 10 ván, v3 có điểm trung bình cao nhất (1523,4) còn v2 và v4 mỗi bản thua một ván (Bảng~\ref{tab:ver}). Khi tăng lên 30 ván, v3 và v5 chỉ thắng 27/30 và 26/30 với điểm trung bình thấp hơn bản gốc (30/30, 1404,6). Mẫu 10 ván vì vậy chưa đủ để phân biệt các phiên bản, và nhóm giữ nguyên \texttt{betterEvaluationFunction} ban đầu.
+Trên 10 ván ở cùng độ sâu 3, bản gốc (10/10, điểm trung bình 1354,7) và v3 (10/10, 1366,1) toàn thắng và vượt trội so với hàm mặc định (7/10, 912,3), trong khi v2 và v4 mỗi bản thua một ván (Bảng~\ref{tab:ver}). Khi tăng cỡ mẫu lên 30 ván, cả bốn phiên bản của hàm đánh giá nhóm (26/30 đến 27/30 ván thắng, điểm trung bình từ 1180,6 đến 1312,5) tiếp tục bỏ xa hàm mặc định (15/30, 599,7). Bản gốc (27/30, 1279,6) và v3 (27/30, 1312,5) đạt cùng tỉ lệ thắng cao nhất, cao hơn v2 (26/30, 1221,6) và v4 (26/30, 1180,6). Do v3 chỉ nhỉnh hơn bản gốc 32,9 điểm với cùng tỉ lệ thắng 27/30, nhóm giữ nguyên \texttt{betterEvaluationFunction} ban đầu.
 
 \subsection{Kết quả Autograder}
 \begin{table}[!ht]
