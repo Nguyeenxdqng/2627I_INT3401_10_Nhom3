@@ -322,7 +322,7 @@ Bảng~\ref{tab:trap} cho thấy Alpha-Beta thua cả 10 ván còn Expectimax th
     \centering
     \scriptsize
     \setlength{\tabcolsep}{3pt}
-    \caption{Các phiên bản hàm đánh giá (Expectimax, \texttt{smallClassic}, độ sâu 3, cờ \texttt{-f}).}
+    \caption{Các phiên bản hàm đánh giá (Expectimax, \texttt{smallClassic}, độ sâu 2, cờ \texttt{-f}).}
     \label{tab:ver}
     \begin{tabular}{llcccc}
     \toprule
@@ -339,7 +339,7 @@ Bảng~\ref{tab:trap} cho thấy Alpha-Beta thua cả 10 ván còn Expectimax th
     \end{tabular}
 \end{table}
 
-Trên 10 ván ở cùng độ sâu 3, bản gốc (10/10, điểm trung bình 1354,7) và v3 (10/10, 1366,1) toàn thắng và vượt trội so với hàm mặc định (7/10, 912,3), trong khi v2 và v4 mỗi bản thua một ván (Bảng~\ref{tab:ver}). Khi tăng cỡ mẫu lên 30 ván, cả bốn phiên bản của hàm đánh giá nhóm (26/30 đến 27/30 ván thắng, điểm trung bình từ 1180,6 đến 1312,5) tiếp tục bỏ xa hàm mặc định (15/30, 599,7). Bản gốc (27/30, 1279,6) và v3 (27/30, 1312,5) đạt cùng tỉ lệ thắng cao nhất, cao hơn v2 (26/30, 1221,6) và v4 (26/30, 1180,6). Do v3 chỉ nhỉnh hơn bản gốc 32,9 điểm với cùng tỉ lệ thắng 27/30, nhóm giữ nguyên \texttt{betterEvaluationFunction} ban đầu.
+Trên 10 ván ở cùng độ sâu 2, bản gốc (10/10, điểm trung bình 1354,7) và v3 (10/10, 1366,1) toàn thắng và vượt trội so với hàm mặc định (7/10, 912,3), trong khi v2 và v4 mỗi bản thua một ván (Bảng~\ref{tab:ver}). Khi tăng cỡ mẫu lên 30 ván, cả bốn phiên bản của hàm đánh giá nhóm (26/30 đến 27/30 ván thắng, điểm trung bình từ 1180,6 đến 1312,5) tiếp tục bỏ xa hàm mặc định (15/30, 599,7). Bản gốc (27/30, 1279,6) và v3 (27/30, 1312,5) đạt cùng tỉ lệ thắng cao nhất, cao hơn v2 (26/30, 1221,6) và v4 (26/30, 1180,6). Do v3 chỉ nhỉnh hơn bản gốc 32,9 điểm với cùng tỉ lệ thắng 27/30, nhóm giữ nguyên \texttt{betterEvaluationFunction} ban đầu.
 
 \subsection{Kết quả Autograder}
 \begin{table}[!ht]

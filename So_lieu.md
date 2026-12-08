@@ -86,7 +86,7 @@
 
 ---
 
-## 8. Project 2: Các phiên bản hàm đánh giá (Expectimax, `smallClassic`, depth 3, cờ `-f`)
+## 8. Project 2: Các phiên bản hàm đánh giá (Expectimax, `smallClassic`, depth 2, cờ `-f`)
 
 | Phiên bản | Thay đổi trọng số | Thắng (10 ván) | Điểm TB (10 ván) | Thắng (30 ván) | Điểm TB (30 ván) |
 | :--- | :--- | :---: | :---: | :---: | :---: |
