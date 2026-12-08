@@ -7,3 +7,8 @@ Average Score: 1203.2
 Scores:        1677.0, 1360.0, 1274.0, 16.0, 1689.0
 Win Rate:      4/5 (0.80)
 Record:        Win, Win, Win, Loss, Win
+{"game": 1, "win": true, "score": 1677.0, "turns": 173, "stops": 40, "mean_decision_seconds": 0.006760001734141032, "median_decision_seconds": 0.005620099997031502, "p95_decision_seconds": 0.016511099998751888, "max_decision_seconds": 0.04543289999855915}
+{"game": 2, "win": true, "score": 1360.0, "turns": 90, "stops": 7, "mean_decision_seconds": 0.004289331111107862, "median_decision_seconds": 0.0034475000011298107, "p95_decision_seconds": 0.012448999998014187, "max_decision_seconds": 0.018474500000593252}
+{"game": 3, "win": true, "score": 1274.0, "turns": 176, "stops": 38, "mean_decision_seconds": 0.004558161363547697, "median_decision_seconds": 0.0038967999989836244, "p95_decision_seconds": 0.01021269999910146, "max_decision_seconds": 0.017174799999338575}
+{"game": 4, "win": false, "score": 16.0, "turns": 274, "stops": 138, "mean_decision_seconds": 0.0052285788321177595, "median_decision_seconds": 0.0042854500006797025, "p95_decision_seconds": 0.010925300000963034, "max_decision_seconds": 0.0162053999993077}
+{"game": 5, "win": true, "score": 1689.0, "turns": 161, "stops": 60, "mean_decision_seconds": 0.005648263975096106, "median_decision_seconds": 0.0049849999995785765, "p95_decision_seconds": 0.01263430000108201, "max_decision_seconds": 0.017101499997806968}
